@@ -56,3 +56,29 @@ if (filters) {
   });
   apply(requested);
 }
+
+// Opt-in LaTeX: add `data-math` to <article class="post-body"> to render $...$, $$...$$, \(...\), \[...\] with KaTeX.
+const mathEl = document.querySelector('.post-body[data-math]');
+if (mathEl) {
+  const KATEX = 'https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/';
+  const load = (tag, attrs) => new Promise((ok, fail) => {
+    const el = document.createElement(tag);
+    Object.assign(el, attrs, { crossOrigin: 'anonymous', onload: ok, onerror: fail });
+    document.head.appendChild(el);
+  });
+  load('link', { rel: 'stylesheet', href: KATEX + 'katex.min.css',
+    integrity: 'sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+' });
+  load('script', { src: KATEX + 'katex.min.js',
+    integrity: 'sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg' })
+    .then(() => load('script', { src: KATEX + 'contrib/auto-render.min.js',
+      integrity: 'sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk' }))
+    .then(() => renderMathInElement(mathEl, {
+      delimiters: [
+        { left: '$$', right: '$$', display: true },
+        { left: '\\[', right: '\\]', display: true },
+        { left: '\\(', right: '\\)', display: false },
+        { left: '$', right: '$', display: false },
+      ],
+      throwOnError: false,
+    }));
+}
