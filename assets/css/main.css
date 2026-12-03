@@ -685,3 +685,9 @@ p:last-child { margin-bottom: 0; }
 .post-back { display: inline-block; margin-top: 3rem; font-weight: 600; }
 
 .site-footer { background: var(--navy); padding: 0 0 2rem; }
+
+/* Blog figures */
+.post-figure { margin: 2rem 0; }
+.post-figure svg { display: block; width: 100%; height: auto; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); }
+.post-figure figcaption { margin-top: .75rem; font-size: .95rem; color: var(--text-muted); }
+.post-figure figcaption strong { color: var(--text); }

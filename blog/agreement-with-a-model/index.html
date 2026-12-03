@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agreement with a model — James Pustejovsky</title>
+  <meta name="description" content="A commuting square: composing meanings in a model versus composing vectors in an algebra." />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/main.css" />
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="/" class="nav-brand">James <span>Pustejovsky</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="/#research">Research</a></li>
+      <li><a href="/#publications">Publications</a></li>
+      <li><a href="/#teaching">Teaching</a></li>
+      <li><a href="/blog/" class="active">Blog</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <span class="section-label">Blog</span>
+    <h1>Agreement with a model</h1>
+    <div class="post-meta"><time datetime="2026-12-03T12:25:01-05:00">December 3, 2026 · 12:25 PM EST</time></div>
+    <!-- Use the same datetime/time text on the card in blog/index.html. -->
+    <!-- Tags: space-separated, e.g. "cs135 research". Use the same tags on the card in blog/index.html. -->
+    <div class="post-tags" data-tags="research"></div>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <article class="post-body" data-math>
+      <figure class="post-figure">
+        <svg viewBox="0 0 720 250" role="img" aria-labelledby="fig1-title fig1-desc" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#2a2218">
+          <title id="fig1-title">Commuting square: model composition and algebra composition agree</title>
+          <desc id="fig1-desc">Top row: meanings of the parts (Jaco; those who ate a biscuit) compose in the model to the meaning of the whole (true). Bottom row: vectors of the parts (s_j and s_j) compose in the algebra to the vector of the whole (1). Each top node is encoded by h into the node below it.</desc>
+          <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a2218"/></marker></defs>
+          <rect x="10" y="20" width="250" height="68" rx="6" fill="#2e7d32" fill-opacity=".08" stroke="#2e7d32" stroke-width="1.3"/>
+      <text x="22" y="46" font-weight="700">meanings of the parts</text>
+      <text x="22" y="70">Jaco; those who ate a biscuit</text>
+          <rect x="490" y="20" width="220" height="68" rx="6" fill="#2e7d32" fill-opacity=".08" stroke="#2e7d32" stroke-width="1.3"/>
+      <text x="502" y="46" font-weight="700">meaning of the whole</text>
+      <text x="502" y="70">true</text>
+          <rect x="10" y="160" width="250" height="68" rx="6" fill="#b26a00" fill-opacity=".08" stroke="#b26a00" stroke-width="1.3"/>
+      <text x="22" y="186" font-weight="700">vectors of the parts</text>
+      <text x="22" y="210">Jaco: <tspan font-style="italic">s</tspan><tspan font-style="italic" font-size="11" dy="4">j</tspan><tspan dy="-4" xml:space="preserve">;  </tspan><tspan font-style="italic">ate a biscuit</tspan>: <tspan font-style="italic">s</tspan><tspan font-style="italic" font-size="11" dy="4">j</tspan></text>
+          <rect x="490" y="160" width="220" height="68" rx="6" fill="#b26a00" fill-opacity=".08" stroke="#b26a00" stroke-width="1.3"/>
+      <text x="502" y="186" font-weight="700">vector of the whole</text>
+      <text x="502" y="210">1</text>
+          <g stroke="#2a2218" stroke-width="1.4" marker-end="url(#arr)">
+            <line x1="266" y1="54" x2="484" y2="54"/>
+            <line x1="266" y1="194" x2="484" y2="194"/>
+            <line x1="135" y1="94" x2="135" y2="154"/>
+            <line x1="600" y1="94" x2="600" y2="154"/>
+          </g>
+          <g font-size="12" text-anchor="middle">
+            <text x="375" y="44">compose in the model</text>
+            <text x="375" y="184">compose in the algebra</text>
+          </g>
+          <text x="127" y="128" font-size="12" text-anchor="end">encode, <tspan font-style="italic">h</tspan></text>
+          <text x="608" y="128" font-size="12">encode, <tspan font-style="italic">h</tspan></text>
+        </svg>
+        <figcaption><strong>Figure 1.</strong> Agreement with a model. The vector interpretation is correct for a fragment when the two routes give the same result for every expression of the fragment. The vectors shown are those of the slots section, where only Jaco ate a biscuit.</figcaption>
+      </figure>
+
+      <a class="post-back" href="/blog/">← All posts</a>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <div>© 2026 James Pustejovsky · Brandeis University</div>
+      <div><a href="/" style="color:rgba(255,255,255,.35);">pusto.com</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="/blog/blog.js"></script>
+</body>
+</html>
